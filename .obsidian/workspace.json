@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "04_Drafts/Черновой абзац.md",
+                "file": "05_Output/Аннотация исследования.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Черновой абзац"
+              "title": "Аннотация исследования"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "04_Drafts/Черновой абзац.md",
+                "file": "05_Output/Аннотация исследования.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "04_Drafts/Черновой абзац.md",
+                "file": "05_Output/Аннотация исследования.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "04_Drafts/Черновой абзац.md",
+                "file": "05_Output/Аннотация исследования.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,9 +190,10 @@
   },
   "active": "cdf0be5d304b58c4",
   "lastOpenFiles": [
+    "04_Drafts/Черновой абзац.md",
+    "05_Output/Аннотация исследования.md",
     "00_Inbox/Выписка Васько Тихонова 2023.md",
     "01_Literature/Васько Тихонова 2023.md",
-    "04_Drafts/Черновой абзац.md",
     "03_Projects/План исследования.md",
     "02_Notes/Виртуальная среда.md",
     "02_Notes/Постепенное погружение.md",
